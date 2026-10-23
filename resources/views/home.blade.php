@@ -25,7 +25,7 @@
 <section class="section">
     <div class="container">
         <div class="section-title"><h2>À propos</h2></div>
-        <p class="lead text-center mx-auto" style="max-width:920px;font-size:1.05rem">{!! $c['about'] !!}</p>
+        <p class="lead text-left mx-auto" style="max-width:920px;font-size:1.05rem">{!! $c['about'] !!}</p>
     </div>
 </section>
 
