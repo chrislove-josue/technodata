@@ -62,7 +62,6 @@
                 <ul class="list-unstyled">
                     <li><a href="{{ route('home') }}">Accueil</a></li>
                     <li><a href="{{ route('services') }}">Service</a></li>
-                    <li><a href="{{ route('team') }}">Équipe</a></li>
                     <li><a href="{{ route('contact') }}">Contact</a></li>
                     <li><a href="{{ route('join') }}">Nous rejoindre</a></li>
                 </ul>
