@@ -4,7 +4,7 @@ return [
     'name' => 'TECHNODATA',
     'tagline' => 'Nous sommes la solution.',
     'address' => 'Akpakpa Sodjèatinmey, lot 112 Immeuble Technodata en face de la SOBEBRA, COTONOU, BÉNIN',
-    'phones' => ['+229 01 21 33 57 30', '+229 01 91 43 55 55', '+229 01 99 20 06 06'],
+    'phones' => ['+229 21 33 57 30', '+229 01 91 43 55 55', '+229 01 99 20 06 06'],
     'email' => 'info@technodata.africa',
     'social' => [
         'twitter' => 'https://twitter.com/TechnodataB',
