@@ -5,7 +5,7 @@
 <section class="section">
     <div class="container" style="max-width:860px">
         <div class="section-title"><h2>Rejoignez Notre Équipe Innovante !</h2></div>
-        <p class="text-center mb-5">Créé en 2017, <strong>TECHNODATA</strong> est une entreprise de services numériques qui s'inscrit aujourd'hui comme un pilier du développement du numérique au Bénin et dans la sous-région. Nos domaines d'intervention : la transformation digitale, le développement de solutions innovantes en génie logiciel, la cybersécurité, l'infrastructure réseaux informatiques et télécoms, les services cloud, le conseil, et les formations professionnelles en informatique.</p>
+        <p class="text-lef mb-5">Créé en 2017, <strong>TECHNODATA</strong> est une entreprise de services numériques qui s'inscrit aujourd'hui comme un pilier du développement du numérique au Bénin et dans la sous-région. Nos domaines d'intervention : la transformation digitale, le développement de solutions innovantes en génie logiciel, la cybersécurité, l'infrastructure réseaux informatiques et télécoms, les services cloud, le conseil, et les formations professionnelles en informatique.</p>
         <h3 class="h4 text-center mb-4">Déposez votre candidature et rejoignez-nous !</h3>
         @include('partials.flash')
         <form method="POST" action="{{ route('join.send') }}" enctype="multipart/form-data" class="card card-td p-4">
