@@ -40,7 +40,7 @@ return [
         ['Audit des Systèmes d\'Information', 'bi-clipboard-check', 'route:services'],
         ['Matériels Informatique et Télécoms', 'bi-pc-display', 'route:services'],
         ['Intégration de Solution', 'bi-puzzle', 'route:services'],
-        ['Formation et Certification', 'bi-mortarboard', 'https://training.technodatasolutions.bj'],
+        ['Formation et Certification', 'bi-mortarboard', 'route:services'],
         ['Conseil', 'bi-chat-square-text', 'route:contact'],
     ],
 
