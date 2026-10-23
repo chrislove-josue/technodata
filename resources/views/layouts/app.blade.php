@@ -32,7 +32,6 @@
         <div class="collapse navbar-collapse justify-content-end" id="nav">
             <ul class="navbar-nav">
                 <li class="nav-item"><a class="nav-link {{ request()->routeIs('home') ? 'active' : '' }}" href="{{ route('home') }}">Accueil</a></li>
-                <li class="nav-item"><a class="nav-link" href="{{ $c['training_url'] }}" target="_blank" rel="noopener">Formation</a></li>
                 <li class="nav-item"><a class="nav-link {{ request()->routeIs('services') ? 'active' : '' }}" href="{{ route('services') }}">Service</a></li>
                 <li class="nav-item"><a class="nav-link {{ request()->routeIs('achievements') ? 'active' : '' }}" href="{{ route('achievements') }}">Réalisation</a></li>
                 <li class="nav-item"><a class="nav-link {{ request()->routeIs('contact') ? 'active' : '' }}" href="{{ route('contact') }}">Contact</a></li>
@@ -62,7 +61,6 @@
                 <h5>Liens</h5>
                 <ul class="list-unstyled">
                     <li><a href="{{ route('home') }}">Accueil</a></li>
-                    <li><a href="{{ $c['training_url'] }}" target="_blank" rel="noopener">Formation</a></li>
                     <li><a href="{{ route('services') }}">Service</a></li>
                     <li><a href="{{ route('team') }}">Équipe</a></li>
                     <li><a href="{{ route('contact') }}">Contact</a></li>
