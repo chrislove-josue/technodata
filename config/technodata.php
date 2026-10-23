@@ -12,8 +12,7 @@ return [
         'instagram' => 'https://www.instagram.com/technodatasolutions/',
         'linkedin' => 'https://www.linkedin.com/company/technodata-solutions',
     ],
-    'training_url' => 'https://training.technodatasolutions.bj/',
-    'hosting_url' => 'https://tdshosting.bj',
+    'hosting_url' => 'https://tdscloud.cloud',
 
     'slides' => [
         ['img' => 'slide-1-1.jpg', 'title' => 'Bienvenue sur TECHNODATA', 'text' => 'Nous sommes la solution.'],
@@ -33,7 +32,7 @@ return [
 
     // [titre, icône Bootstrap Icons, lien (route|url)]
     'home_services' => [
-        ['Hébergement Web', 'bi-hdd-network', 'https://tdshosting.bj'],
+        ['Hébergement Web', 'bi-hdd-network', 'https://tdscloud.cloud/'],
         ['Génie Logiciel', 'bi-code-slash', 'route:services'],
         ['Infrastructure Réseaux', 'bi-diagram-3', 'route:services'],
         ['Audit et Sécurité Informatique', 'bi-shield-lock', 'route:services'],
